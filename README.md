@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # STAN_chatbot
 
 # 🤖 STAN Chatbot - Human-Like Conversational AI
@@ -370,3 +371,6 @@ Returns personalized response to user
 **Result:** 70% token reduction while maintaining context quality
 
 ---
+=======
+# STAN_chatbot
+>>>>>>> 14badccdfd92f87a01c345d689550b6f6fc8e4e2
